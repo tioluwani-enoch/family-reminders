@@ -1,0 +1,98 @@
+[
+  {
+    "id": "1",
+    "name": "Pops",
+    "relation": "father",
+    "channel": "WhatsApp",
+    "phone": "+2348032338771",
+    "dailyTarget": true,
+    "weeklyTarget": false,
+    "lastContacted": null,
+    "locale": "en-NG",
+    "notes": ""
+  },
+  {
+    "id": "2",
+    "name": "Mom",
+    "relation": "mother",
+    "channel": "WhatsApp",
+    "phone": "+2348069783312",
+    "dailyTarget": true,
+    "weeklyTarget": false,
+    "lastContacted": null,
+    "locale": "en-NG",
+    "notes": ""
+  },
+  {
+    "id": "3",
+    "name": "Mr. Akin Ademola",
+    "relation": "uncle",
+    "channel": "WhatsApp",
+    "phone": "+16782964032",
+    "dailyTarget": false,
+    "weeklyTarget": true,
+    "lastContacted": null,
+    "locale": "en-US",
+    "notes": ""
+  },
+  {
+    "id": "4",
+    "name": "Aunty Lara Akintunde",
+    "relation": "aunt",
+    "channel": "WhatsApp",
+    "phone": "+14047979200",
+    "dailyTarget": false,
+    "weeklyTarget": true,
+    "lastContacted": null,
+    "locale": "en-US",
+    "notes": ""
+  },
+  {
+    "id": "5",
+    "name": "Aunty Segun",
+    "relation": "aunt",
+    "channel": "WhatsApp",
+    "phone": "+18322312639",
+    "dailyTarget": false,
+    "weeklyTarget": true,
+    "lastContacted": null,
+    "locale": "en-US",
+    "notes": ""
+  },
+  {
+    "id": "6",
+    "name": "Uncle Segun",
+    "relation": "uncle",
+    "channel": "WhatsApp",
+    "phone": "+18328050528",
+    "dailyTarget": false,
+    "weeklyTarget": true,
+    "lastContacted": null,
+    "locale": "en-US",
+    "notes": ""
+  },
+  {
+    "id": "7",
+    "name": "Uncle Seun",
+    "relation": "uncle",
+    "channel": "Call",
+    "phone": "+18329672573",
+    "dailyTarget": false,
+    "weeklyTarget": true,
+    "lastContacted": null,
+    "locale": "en-US",
+    "notes": ""
+  },
+  {
+    "id": "8",
+    "name": "Cecelia O World",
+    "relation": "aunt",
+    "channel": "Call",
+    "phone": "+15754188252",
+    "dailyTarget": false,
+    "weeklyTarget": true,
+    "lastContacted": null,
+    "locale": "en-US",
+    "notes": ""
+  }
+]

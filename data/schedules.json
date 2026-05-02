@@ -1,0 +1,16 @@
+[
+  {
+    "id": "s1",
+    "group": "parents",
+    "days": [0, 1, 2, 3, 4, 5, 6],
+    "timeOfDay": "09:00",
+    "enabled": true
+  },
+  {
+    "id": "s2",
+    "group": "uncles_aunts",
+    "days": [6],
+    "timeOfDay": "15:00",
+    "enabled": true
+  }
+]

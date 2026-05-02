@@ -1,0 +1,76 @@
+[
+  {
+    "id": "t1",
+    "dayOfWeek": 1,
+    "channel": "WhatsApp",
+    "content": "Good morning, {name}! Hope you're having a great day. Just checking in.",
+    "isActive": true
+  },
+  {
+    "id": "t2",
+    "dayOfWeek": 2,
+    "channel": "WhatsApp",
+    "content": "Hey {name}, thinking of you today. Hope all is well.",
+    "isActive": true
+  },
+  {
+    "id": "t3",
+    "dayOfWeek": 3,
+    "channel": "WhatsApp",
+    "content": "Hi {name}! Just wanted to say hi and see how you're doing.",
+    "isActive": true
+  },
+  {
+    "id": "t4",
+    "dayOfWeek": 4,
+    "channel": "WhatsApp",
+    "content": "Hey {name}, hope your week is going well!",
+    "isActive": true
+  },
+  {
+    "id": "t5",
+    "dayOfWeek": 5,
+    "channel": "WhatsApp",
+    "content": "Happy Friday, {name}! Hope you had a great week.",
+    "isActive": true
+  },
+  {
+    "id": "t6",
+    "dayOfWeek": 6,
+    "channel": "WhatsApp",
+    "content": "Good afternoon, {name}! Hope you're having a wonderful Saturday.",
+    "isActive": true
+  },
+  {
+    "id": "t7",
+    "dayOfWeek": 6,
+    "channel": "WhatsApp",
+    "relation": "uncle",
+    "content": "Good evening, sir. How're you doing? I hope you're doing great. How's your family doing? I hope they're doing great.",
+    "isActive": true
+  },
+  {
+    "id": "t8",
+    "dayOfWeek": 6,
+    "channel": "WhatsApp",
+    "relation": "aunt",
+    "content": "Good evening, ma. How're you doing? I hope you're doing great. How's the family doing, ma. Hope everyone's doing great.",
+    "isActive": true
+  },
+  {
+    "id": "t9",
+    "dayOfWeek": 6,
+    "channel": "Call",
+    "relation": "uncle",
+    "content": "Good evening, sir. How're you doing? I hope you're doing great. How's your family doing? I hope they're doing great.",
+    "isActive": true
+  },
+  {
+    "id": "t10",
+    "dayOfWeek": 6,
+    "channel": "Call",
+    "relation": "aunt",
+    "content": "Good evening, ma. How're you doing? I hope you're doing great. How's the family doing, ma. Hope everyone's doing great.",
+    "isActive": true
+  }
+]
